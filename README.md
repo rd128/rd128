@@ -5,8 +5,8 @@
 
 - 👀 I’m an SDET with a decade of experience hunting bugs and automating workflows, interested in **enhancing software quality through rigorous testing and automation**.
 - 🌱 I’m currently learning **AI in testing**.
-- 👨‍💻 All of my projects are available at https://github.com/rd128
-- 📫 How to reach me: reshmacd.28@gmail.com
+- 👨‍💻 My handon projects are available at https://github.com/rd128
+- 📫 reach me: reshmacd.28@gmail.com
 - 📄 Know about my experiences: https://linkedin.com
 - ⚡ Fun fact: **A decade in testing makes me create multiple scenarios and outcomes even in my day-to-day chores!**
 - 💬 Ask me about: Selenium, SDET, Java, Postman, Playwright, JavaScript, WebdriverIO, POS, Retail Domain, Insurance Domain, Payments, JIRA.
