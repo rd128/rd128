@@ -1,23 +1,38 @@
 # rd128
+# Hi 👋, I'm Reshma D
 
-Hi Am Reshma!!
-an SDET with a decade 👀 for bugs and automating 
- I’m interested in enhancing software quality through rigorous testing and automation.
-🌱 I’m currently learning AI in testing
-👨‍💻 All of my projects are available at https://github.com/rd128
-📫 How to reach me: reshmacd.28@gmail.com
-📄 Know about my experiences: www.linkedin.com/in/reshma-d-baa103215
-⚡ Fun fact:A decade in testing makes me to create multiple scenarios and its outcomes even in my day to day chores
-💬 Ask me about: Selenium, SDET, JAVA, POSTMAN, Playwright,Javascript,WebdriverIO,Pos,Retail Domain,Insurance Domain,Payements,JIRA.
-🛠 Skills & Expertise
-Testing: Manual, Automation Playwright with JavaScript,Selenium with Java
-Tools & Frameworks: JIRA (Story and Bug Management), Postman (API Testing and Collection Management), GitLab (Version Control), Maven (Build and Dependency Management)
-Programming Languages: Java, JavaScript
-Web Technologies: HTML, CSS
-Methodologies: Agile (Scrum)
-Database: SQL 
-🌟 Cerifications
-ISTQB founation Level certified
-🎓 Education
-BTech (Electronics and Communication) 2011 – 2015
-First Class with Disctinction
+### Software Development Engineer in Test (SDET)
+
+- 👀 I’m an SDET with a decade of experience hunting bugs and automating workflows, interested in **enhancing software quality through rigorous testing and automation**.
+- 🌱 I’m currently learning **AI in testing**.
+- 👨‍💻 All of my projects are available at https://github.com/rd128
+- 📫 How to reach me: reshmacd.28@gmail.com
+- 📄 Know about my experiences: https://linkedin.com
+- ⚡ Fun fact: **A decade in testing makes me create multiple scenarios and outcomes even in my day-to-day chores!**
+- 💬 Ask me about: Selenium, SDET, Java, Postman, Playwright, JavaScript, WebdriverIO, POS, Retail Domain, Insurance Domain, Payments, JIRA.
+
+---
+
+### 🛠 Skills & Expertise
+
+- **Testing:** Manual Testing, Automation (Playwright with JavaScript, Selenium with Java)
+- **Tools & Frameworks:** JIRA (Story and Bug Management), Postman (API Testing and Collection Management), GitLab (Version Control), Maven (Build and Dependency Management)
+- **Programming Languages:** Java, JavaScript
+- **Web Technologies:** HTML, CSS
+- **Methodologies:** Agile (Scrum)
+- **Database:** SQL
+
+---
+
+### 🌟 Certifications
+
+- **1 Million Prompters** – Dubai Future Foundation (Aug 2026)
+- **Upcode AI Bootcamp UAE 2.0** – Upcode Software Labs (Jun 2026)
+- **ISTQB® Foundation Level Certified** – Indian Testing Board (Aug 2024)
+
+---
+
+### 🎓 Education
+
+**B.Tech in Electronics and Communication** | 2011 – 2015  
+First Class with Distinction
