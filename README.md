@@ -3,7 +3,7 @@
 
 ### Software Development Engineer in Test (SDET)
 
-- 👀 I’m an SDET with a decade of experience hunting bugs and automating workflows, interested in **enhancing software quality through rigorous testing and automation**.
+- 👀 I’m an SDET with a decade of experience hunting bugs and automating workflows
 - 🌱 I’m currently learning **AI in testing**.
 - 👨‍💻 My handson projects done outside office are available at https://github.com/rd128
 - 📫 reach me: reshmacd.28@gmail.com
