@@ -16,11 +16,16 @@
 ### 🛠 Skills & Expertise
 
 - **Testing:** Manual Testing, Automation (Playwright with JavaScript, Selenium with Java)
-- **Tools & Frameworks:** JIRA (Story and Bug Management), Postman (API Testing and Collection Management), GitLab (Version Control), Maven (Build and Dependency Management)
+- **Tools :**  Postman (API Testing ), GitLab (Version Control), Maven (Build and Dependency Management)
 - **Programming Languages:** Java, JavaScript
+- - **Automation Framework:** DataDriven using TestNG, BDD using Cucumber
+  - **Test Management Tools:** JIRA, HP ALM, Testrail
 - **Web Technologies:** HTML, CSS
 - **Methodologies:** Agile (Scrum)
 - **Database:** SQL
+- **Technology specific Tools:** SAP ECC, SAP Hybris
+-  **Domain:** Retail,Insurance,LifeScience,PoS machine hands on and payment level testing 
+-  
 
 ---
 
