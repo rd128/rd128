@@ -24,7 +24,7 @@
 - **Methodologies:** Agile (Scrum)
 - **Database:** SQL
 - **Technology specific Tools:** SAP ECC, SAP Hybris
--  **Domain:** Retail,Insurance,LifeScience,PoS machine hands on and payment level testing 
+-  **Domain:** Retail,Insurance,LifeScience,PoS machine hands on and payement level testing 
 -  
 
 ---
