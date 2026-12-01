@@ -5,7 +5,7 @@
 
 - 👀 I’m an SDET with a decade of experience hunting bugs and automating workflows
 - 🌱 I’m currently learning **AI in testing**.
-- 👨‍💻 My handson projects done outside office are available at https://github.com/rd128
+- 👨‍💻 My handson projects done outside office works are available at https://github.com/rd128
 - 📫 reach me: reshmacd.28@gmail.com
 - 📄 Know about my experiences: https://linkedin.com
 - ⚡ Fun fact: **A decade in testing makes me create multiple scenarios and outcomes even in my day-to-day chores!**
