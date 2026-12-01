@@ -8,7 +8,7 @@
 - 👨‍💻 My handson projects done outside office works are available at https://github.com/rd128
 - 📫 reach me: reshmacd.28@gmail.com
 - 📄 Know about my experiences: https://linkedin.com
-- ⚡ Fun fact: **A decade in testing makes me create multiple scenarios and outcomes even in my day-to-day chores!**
+- ⚡ Fun fact: **A decade in testing makes me create multiple scenarios and outcomes even for my day-to-day chores!**
 - 💬 Ask me about: Selenium, SDET, Java, Postman, Playwright, JavaScript, WebdriverIO, POS, Retail Domain, Insurance Domain, Payments, JIRA.
 
 ---
